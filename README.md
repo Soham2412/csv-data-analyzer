@@ -14,6 +14,11 @@ It helps inspect data structure, summary statistics, and missing values.
 - Shows statistical summary
 - Detects missing values
 
+## Sample Data
+
+This repository includes a sample CSV file (`data.csv`) created for demonstration and testing purposes.  
+The data represents realistic personal expense records and does not contain any real or sensitive information.
+
 ## ▶ How to Run
 1. Install Python
 2. Install Pandas:
